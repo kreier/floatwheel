@@ -45,3 +45,14 @@ The battery pack is backed with 1 year of warrenty against any manufacture defec
 ### Shipping
 
 The battery pack will be shipped by sea then be delivered by local postal service provider which will take around 40 days to arrive, please order ahead of time so we can arrange the shipping.
+
+---
+
+## 2026 Update
+
+Five years later, DIY and commercial self-balancing battery packs have moved significantly forward:
+
+- **Answering the 2022 BMS wiring question:** Balance leads should stay **neatly routed and strain-relieved inside the battery enclosure** alongside the BMS (protected by FR4 plates, fishpaper, and silicone wire), with only the main fused discharge leads, charge port leads, and (if using a smart BMS) a sealed CAN-BUS / UART connector exiting the enclosure. Leaving exposed balance wires outside the box creates a serious short-circuit and moisture hazard.
+- **Cell choice:** For the 350W prototype, the original 12S2P NCR18650B plan (44.4–50.4V) is fine at low current limits (≤ 15A battery max), since NCR18650B cells are energy-oriented rather than high-drain. For higher-power upgrades, modern builds use high-discharge 21700 cells (e.g., Samsung 50S / Molicel P42A / P45B).
+- **Commercial Reference (2026):** The **[Floatwheel ADV2](https://floatwheel.co)** ships with an **84V 10Ah (740Wh) 20S2P Samsung 50S** pack and a **Smart CAN-BUS BMS** that reports live per-cell voltages and temperatures directly inside VESC Tool.
+
