@@ -1,5 +1,8 @@
 # floatwheel
 
+![GitHub License](https://img.shields.io/github/license/kreier/floatwheel)
+![GitHub Release](https://img.shields.io/github/v/release/kreier/floatwheel)
+
 DIY self-balancing one-wheel project — originally started in **January 2022** in collaboration with students at SSIS, and updated in **December 2026** (5 years later) with balancing software, a desktop simulator, modern VESC + ReFloat documentation, and a concept render.
 
 ![AI-generated 2026 concept image of the completed DIY Floatwheel](docs/concept-2026.jpg)
