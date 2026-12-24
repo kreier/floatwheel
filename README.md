@@ -39,6 +39,8 @@ Floatwheel evolved from a DIY kit into a full commercial VESC-based self-balanci
 
 - Official website: **[floatwheel.co](https://floatwheel.co)**
 
+It's strange to see that we have only 350 Watt, while floatwheel has 2800 to 8100. Well, there are enough accidents, so keeping it slow might be a smart move.
+
 ## License
 
 MIT License — see [LICENSE](LICENSE).
